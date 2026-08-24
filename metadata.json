@@ -1,0 +1,6 @@
+{
+  "name": "PrintPulse Pro",
+  "description": "Enterprise B2B 3D printing fleet operations, real-time live monitoring, production queue, telemetry, and analytics platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

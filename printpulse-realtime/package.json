@@ -1,0 +1,26 @@
+{
+  "name": "printpulse-realtime",
+  "version": "0.1.0",
+  "description": "PrintPulse Pro Realtime Cloudflare Worker & WebSocket Telemetry Gateway",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "cloudflare-worker",
+    "3d-printer",
+    "printpulse",
+    "telemetry",
+    "realtime",
+    "websocket"
+  ],
+  "author": "PrintPulse Pro Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240405.0",
+    "typescript": "^5.4.5",
+    "wrangler": "^3.53.0"
+  }
+}
